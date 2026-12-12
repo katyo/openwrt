@@ -12,6 +12,8 @@ src-git;easytier;https://github.com/EasyTier/luci-app-easytier
 src-git;xray;https://github.com/yichya/luci-app-xray
 src-git;amneziawg;https://github.com/Slava-Shchipunov/awg-openwrt
 src-git;dnsproxy;https://github.com/muink/luci-app-dnsproxy
+src-git;rrws;https://github.com/dedikar/RR-WARP-Scanner
+src-git;podkop;https://github.com/itdoginfo/podkop
 endef
 
 define TARGETS
@@ -81,6 +83,10 @@ dnsproxy=y
 luci-app-dnsproxy=y
 luci-app-adblock-fast=y
 luci-proto-amneziawg=y
+luci-app-rrws=y
+sing-box=y
+podkop=y
+luci-app-podkop=y
 easytier=y
 luci-app-easytier=y
 jq=y
